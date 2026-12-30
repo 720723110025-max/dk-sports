@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    scroll-behavior: smooth;
+}
+body {
+    background: white;
+    color: black;
+}
+.navbar {
+    height: 70px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: black;
+}
+.logo {
+    color: yellow;
+    font-size: 27px;
+    font-weight: bold;
+}
+.navlinks {
+    display: flex;
+    gap: 32px;
+}
+.navlinks a {
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+.navlinks a:hover {
+    color: chartreuse;
+}
+.contact {
+    padding: 25px;
+    text-align: center;
+}
+.contact h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.contact p {
+    margin-bottom: 25px;
+}
+.contact form {
+    width: 50%;
+    margin: auto;
+    padding: 25px;
+    background: lavender;
+    text-align: left;
+}
+.contact label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid black;
+    font-size: 15px;
+}
+.contact textarea {
+    height: 120px;
+}
+.contact button {
+    width: 100%;
+    padding: 14px;
+    background: black;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.contact button:hover {
+    background: blue;
+}
+.reviews {
+    padding-left:50px;
+    padding-right: 50px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.reviews h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+.reviewcards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.reviewcard {
+    flex: 1;
+    min-width: 0;
+    background: lavender;
+    border: 1px solid navy;
+    text-align: center;
+}
+.reviewcard h3 {
+    margin-bottom: 12px;
+}
+.stars {
+    color: blue;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+.reviewcard p {
+    line-height: 1.6;
+}
+.sitefooter {
+    background: lightskyblue;
+}
+.footer {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.footer h2 {
+    margin-bottom: 10px;
+}
+.footer h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+.footer p,
+.footerlinks a {
+    color: yellow;
+    line-height: 1.8;
+    text-decoration: none;
+}
+.footerlinks {
+    display: flex;
+    flex-direction: column;
+}
+.footerlinks a:hover {
+    color: black;
+}
+.copyright {
+    padding: 18px ;
+    text-align: center;
+    color: red;
+    font-size: 12px;
+}
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .navlinks {
+        width: 100%;
+        gap: 18px;
+        overflow-x: auto;
+    }
+
+    .contact form {
+        width: 100%;
+    }
+
+    .reviewcards {
+        flex-direction: column;
+    }
+
+    .reviewcard {
+        width: 100%;
+        flex: none;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 28px;
+    }
+}

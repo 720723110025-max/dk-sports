@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body {
+    background: white;
+    color: black;
+}
+.navbar {
+    height: 70px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: black;
+}
+.logo {
+    color: yellow;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.navlinks {
+    display: flex;
+    gap: 32px;
+}
+.navlinks a {
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+.navlinks a:hover {
+    color: chartreuse;
+}
+.products {
+    padding-left: 60px;
+    padding-right: 60px;
+    margin-bottom: 20px;
+}
+.products h2 {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+.productcards {
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
+}
+.productcard {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid lightgray;
+    text-align: center;
+    padding-bottom: 22px;
+    transition: 0.3s;
+}
+.productcard:hover {
+    transform: rotate(1deg);
+}
+.productcard img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.productcard h3 {
+    margin: 18px;
+    font-size: 21px;
+}
+.productcard p {
+    line-height: 1.5;
+}
+.productcard h4 {
+    font-size: 21px;
+    color: darkgreen;
+    margin-bottom: 18px;
+}
+.productcard a {
+    display: block;
+    padding: 25px;
+    background: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.productcard a:hover {
+    background: red;
+}
+.sitefooter {
+    background: lightskyblue;
+}
+
+.footer {
+    padding: 42px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer h2 {
+    margin-bottom: 12px;
+}
+
+.footer h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.footer p,
+.footerlinks a {
+    color: yellow;
+    line-height: 1.8;
+    text-decoration: none;
+}
+
+.footerlinks {
+    display: flex;
+    flex-direction: column;
+}
+
+.footerlinks a:hover {
+    color: black;
+}
+
+.copyright {
+    margin: 0 7%;
+    padding: 18px 0;
+    text-align: center;
+    color: red;
+    font-size: 12px;
+}
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        padding: 18px;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .navlinks {
+        width: 100%;
+        gap: 18px;
+        overflow-x: auto;
+    }
+
+    .products {
+        padding: 45px 6%;
+    }
+
+    .productcards {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .productcard {
+        width: 100%;
+        flex: none;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+}

@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    scroll-behavior: smooth;
+}
+body {
+    background: white;
+    color: black;
+}
+.navbar {
+    height: 70px;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: black;
+}
+.logo {
+    color:yellow;
+    font-size: 27px;
+    font-weight: bold;
+}
+.navlinks {
+    display: flex;
+    gap: 32px;
+}
+.navlinks a {
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+.navlinks a:hover {
+    color: chartreuse;
+}
+.herobutton {
+    display: inline-block;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 13px;
+    background:black;
+    color:white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero {
+    padding-top: 45px;
+    padding-right: 7%;
+    padding-bottom: 45px;
+    padding-left: 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: red;
+}
+.herotext {
+    width: 45%;
+}
+.neww {
+    margin-bottom: 18px;
+    color: blue;
+    font-size: 13px;
+    font-weight: bold;
+}
+.hero h1 {
+    font-size: 64px;
+    line-height: 1;
+}
+.intro {
+    width: 100%;
+    margin-top: 22px;
+    margin-bottom: 28px;
+    color: darkblue;
+    font-size: 17px;
+    line-height: 1.6;
+}
+.heroimage {
+    width: 50%;
+    height: 430px;
+    object-fit: cover;
+}
+.collection {
+    padding-top: 65px;
+    padding-right: 7%;
+    padding-bottom: 65px;
+    padding-left: 7%;
+}
+.collection h2 {
+    margin-bottom: 28px;
+    text-align: center;
+    font-size: 34px;
+}
+.cards {
+    display: flex;
+    justify-content: space-between;
+}
+.card {
+    width: 32%;
+    border: 1px solid lightgray;
+    background: lavender;
+}
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.card h3 {
+    margin-top: 18px;
+    margin-right: 18px;
+    margin-bottom: 8px;
+    margin-left: 18px;
+    font-size: 21px;
+}
+.card p {
+    margin-right: 18px;
+    margin-bottom: 14px;
+    margin-left: 18px;
+    color: blue;
+    line-height: 1.5;
+}
+.card a {
+    display: block;
+    margin-right: 18px;
+    margin-bottom: 20px;
+    margin-left: 18px;
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+}
+.sitefooter {
+    background: lightseagreen;
+}
+.footer {
+    padding-top: 42px;
+    padding-right: 7%;
+    padding-bottom: 42px;
+    padding-left: 7%;
+    display: flex;
+    justify-content: space-between;
+}
+.footer h2 {
+    margin-bottom: 12px;
+}
+.footer h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+.footer p,
+.footerlinks a {
+    color: yellow;
+    line-height: 1.8;
+    text-decoration: none;
+}
+.footerlinks {
+    display: flex;
+    flex-direction: column;
+}
+.footerlinks a:hover {
+    color:black;
+}
+.copyright {
+    margin-right: 7%;
+    margin-left: 7%;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    text-align: center;
+    color: red;
+    font-size: 12px;
+}
+
+html:not(.aos-ready) [data-aos] {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: auto;
+        padding: 18px;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .navlinks {
+        order: 3;
+        width: 100%;
+        gap: 18px;
+        overflow-x: auto;
+    }
+
+    .hero {
+        padding-top: 40px;
+        padding-right: 6%;
+        padding-bottom: 40px;
+        padding-left: 6%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+    }
+
+    .herotext {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .heroimage {
+        width: 100%;
+        height: 300px;
+    }
+
+    .collection {
+        padding-top: 50px;
+        padding-right: 6%;
+        padding-bottom: 50px;
+        padding-left: 6%;
+    }
+
+    .cards {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 28px;
+    }
+}
